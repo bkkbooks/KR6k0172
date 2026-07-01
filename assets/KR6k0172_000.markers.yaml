@@ -1,0 +1,997 @@
+canonical_identifier: bkk:krp/KR6k0172/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6k0172_X_000-0308a, 'n': 0308a, ed: X, source_xml_id: X44.0743.0308a}
+  - {type: line-break, offset: 0, content: '', id: KR6k0172_X_000-0308a01, ed: X, 'n': 0308a01}
+  - {type: line-break, offset: 0, content: '', id: KR6k0172_X_000-0308a02, ed: X, 'n': 0308a02}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6k0172_X_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6k0172_X_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6k0172_X_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '7', id: KR6k0172_X_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '4', id: KR6k0172_X_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '3', id: KR6k0172_X_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '-', id: KR6k0172_X_000-bkkpn7}
+  - {type: punctuation, offset: 0, content: A, id: KR6k0172_X_000-bkkpn8}
+  - {type: line-break, offset: 0, content: '', id: KR6k0172_X_000-0308a03, ed: X, 'n': 0308a03}
+  - {type: line-break, offset: 0, content: '', id: KR6k0172_X_000-0207a01, ed: R070, 'n': 0207a01}
+  - {type: line-break, offset: 5, content: '', id: KR6k0172_X_000-0308a04, ed: X, 'n': 0308a04}
+  - {type: line-break, offset: 5, content: '', id: KR6k0172_X_000-0308a05, ed: X, 'n': 0308a05}
+  - {type: line-break, offset: 5, content: '', id: KR6k0172_X_000-0207a02, ed: R070, 'n': 0207a02}
+  - {type: xml-element, offset: 5, content: '', id: KR6k0172_X_000-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': author}}
+  - {type: indent, offset: 13, content: 　, id: KR6k0172_X_000-bkkind1}
+  - {type: indent, offset: 15, content: 　, id: KR6k0172_X_000-bkkind2}
+  - {type: xml-element, offset: 16, content: '', id: KR6k0172_X_000-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': author}}
+  - {type: line-break, offset: 16, content: '', id: KR6k0172_X_000-0308a06, ed: X, 'n': 0308a06}
+  - {type: line-break, offset: 16, content: '', id: KR6k0172_X_000-0207a03, ed: R070, 'n': 0207a03}
+  - {type: xml-element, offset: 16, content: '', id: pX44p0308a0601, name: p, role: open, attrs: {'xml:id': pX44p0308a0601}}
+  - {type: punctuation, offset: 23, content: ，, id: KR6k0172_X_000-bkkpn9}
+  - {type: punctuation, offset: 29, content: ；, id: KR6k0172_X_000-bkkpn10}
+  - {type: punctuation, offset: 35, content: ，, id: KR6k0172_X_000-bkkpn11}
+  - {type: line-break, offset: 36, content: '', id: KR6k0172_X_000-0308a07, ed: X, 'n': 0308a07}
+  - {type: line-break, offset: 36, content: '', id: KR6k0172_X_000-0207a04, ed: R070, 'n': 0207a04}
+  - {type: punctuation, offset: 41, content: 。, id: KR6k0172_X_000-bkkpn12}
+  - {type: punctuation, offset: 50, content: ，, id: KR6k0172_X_000-bkkpn13}
+  - {type: punctuation, offset: 55, content: 。, id: KR6k0172_X_000-bkkpn14}
+  - {type: line-break, offset: 56, content: '', id: KR6k0172_X_000-0308a08, ed: X, 'n': 0308a08}
+  - {type: line-break, offset: 56, content: '', id: KR6k0172_X_000-0207a05, ed: R070, 'n': 0207a05}
+  - {type: punctuation, offset: 61, content: ，, id: KR6k0172_X_000-bkkpn15}
+  - {type: punctuation, offset: 65, content: 。, id: KR6k0172_X_000-bkkpn16}
+  - {type: punctuation, offset: 69, content: ，, id: KR6k0172_X_000-bkkpn17}
+  - {type: punctuation, offset: 73, content: 。, id: KR6k0172_X_000-bkkpn18}
+  - {type: line-break, offset: 76, content: '', id: KR6k0172_X_000-0308a09, ed: X, 'n': 0308a09}
+  - {type: line-break, offset: 76, content: '', id: KR6k0172_X_000-0207a06, ed: R070, 'n': 0207a06}
+  - {type: punctuation, offset: 77, content: ，, id: KR6k0172_X_000-bkkpn19}
+  - {type: punctuation, offset: 81, content: 。, id: KR6k0172_X_000-bkkpn20}
+  - {type: punctuation, offset: 86, content: ，, id: KR6k0172_X_000-bkkpn21}
+  - {type: substitution, offset: 87, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
+  - {type: punctuation, offset: 90, content: 。, id: KR6k0172_X_000-bkkpn22}
+  - {type: punctuation, offset: 96, content: ，, id: KR6k0172_X_000-bkkpn23}
+  - {type: line-break, offset: 96, content: '', id: KR6k0172_X_000-0308a10, ed: X, 'n': 0308a10}
+  - {type: line-break, offset: 96, content: '', id: KR6k0172_X_000-0207a07, ed: R070, 'n': 0207a07}
+  - {type: variant, offset: 101, length: 1, content: 已, 卍續: 巳}
+  - {type: punctuation, offset: 102, content: 。, id: KR6k0172_X_000-bkkpn24}
+  - {type: punctuation, offset: 108, content: ，, id: KR6k0172_X_000-bkkpn25}
+  - {type: punctuation, offset: 114, content: 。, id: KR6k0172_X_000-bkkpn26}
+  - {type: line-break, offset: 116, content: '', id: KR6k0172_X_000-0308a11, ed: X, 'n': 0308a11}
+  - {type: line-break, offset: 116, content: '', id: KR6k0172_X_000-0207a08, ed: R070, 'n': 0207a08}
+  - {type: punctuation, offset: 118, content: ，, id: KR6k0172_X_000-bkkpn27}
+  - {type: variant, offset: 120, length: 1, content: 已, 卍續: 巳}
+  - {type: punctuation, offset: 122, content: 。, id: KR6k0172_X_000-bkkpn28}
+  - {type: punctuation, offset: 127, content: ，, id: KR6k0172_X_000-bkkpn29}
+  - {type: punctuation, offset: 131, content: 。, id: KR6k0172_X_000-bkkpn30}
+  - {type: punctuation, offset: 135, content: ，, id: KR6k0172_X_000-bkkpn31}
+  - {type: line-break, offset: 136, content: '', id: KR6k0172_X_000-0308a12, ed: X, 'n': 0308a12}
+  - {type: line-break, offset: 136, content: '', id: KR6k0172_X_000-0207a09, ed: R070, 'n': 0207a09}
+  - {type: punctuation, offset: 139, content: 。, id: KR6k0172_X_000-bkkpn32}
+  - {type: punctuation, offset: 143, content: ，, id: KR6k0172_X_000-bkkpn33}
+  - {type: punctuation, offset: 147, content: 。, id: KR6k0172_X_000-bkkpn34}
+  - {type: punctuation, offset: 153, content: ，, id: KR6k0172_X_000-bkkpn35}
+  - {type: line-break, offset: 156, content: '', id: KR6k0172_X_000-0308a13, ed: X, 'n': 0308a13}
+  - {type: line-break, offset: 156, content: '', id: KR6k0172_X_000-0207a10, ed: R070, 'n': 0207a10}
+  - {type: punctuation, offset: 159, content: 。, id: KR6k0172_X_000-bkkpn36}
+  - {type: substitution, offset: 163, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 165, content: ，, id: KR6k0172_X_000-bkkpn37}
+  - {type: punctuation, offset: 169, content: 。, id: KR6k0172_X_000-bkkpn38}
+  - {type: punctuation, offset: 174, content: ，, id: KR6k0172_X_000-bkkpn39}
+  - {type: line-break, offset: 176, content: '', id: KR6k0172_X_000-0308a14, ed: X, 'n': 0308a14}
+  - {type: line-break, offset: 176, content: '', id: KR6k0172_X_000-0207a11, ed: R070, 'n': 0207a11}
+  - {type: punctuation, offset: 178, content: 。, id: KR6k0172_X_000-bkkpn40}
+  - {type: punctuation, offset: 183, content: ，, id: KR6k0172_X_000-bkkpn41}
+  - {type: punctuation, offset: 187, content: 。, id: KR6k0172_X_000-bkkpn42}
+  - {type: substitution, offset: 190, original: 辤, replacement: 辭, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1374}}
+  - {type: punctuation, offset: 191, content: ，, id: KR6k0172_X_000-bkkpn43}
+  - {type: punctuation, offset: 195, content: 。, id: KR6k0172_X_000-bkkpn44}
+  - {type: line-break, offset: 196, content: '', id: KR6k0172_X_000-0308a15, ed: X, 'n': 0308a15}
+  - {type: line-break, offset: 196, content: '', id: KR6k0172_X_000-0207a12, ed: R070, 'n': 0207a12}
+  - {type: punctuation, offset: 199, content: ，, id: KR6k0172_X_000-bkkpn45}
+  - {type: punctuation, offset: 203, content: 。, id: KR6k0172_X_000-bkkpn46}
+  - {type: punctuation, offset: 211, content: 。, id: KR6k0172_X_000-bkkpn47}
+  - {type: line-break, offset: 216, content: '', id: KR6k0172_X_000-0308a16, ed: X, 'n': 0308a16}
+  - {type: line-break, offset: 216, content: '', id: KR6k0172_X_000-0207a13, ed: R070, 'n': 0207a13}
+  - {type: punctuation, offset: 217, content: 。, id: KR6k0172_X_000-bkkpn48}
+  - {type: punctuation, offset: 223, content: ，, id: KR6k0172_X_000-bkkpn49}
+  - {type: punctuation, offset: 229, content: 。, id: KR6k0172_X_000-bkkpn50}
+  - {type: punctuation, offset: 234, content: 。, id: KR6k0172_X_000-bkkpn51}
+  - {type: line-break, offset: 236, content: '', id: KR6k0172_X_000-0308a17, ed: X, 'n': 0308a17}
+  - {type: line-break, offset: 236, content: '', id: KR6k0172_X_000-0207a14, ed: R070, 'n': 0207a14}
+  - {type: variant, offset: 238, length: 1, content: 已, 卍續: 巳}
+  - {type: substitution, offset: 240, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 241, content: 。, id: KR6k0172_X_000-bkkpn52}
+  - {type: punctuation, offset: 246, content: ，, id: KR6k0172_X_000-bkkpn53}
+  - {type: punctuation, offset: 250, content: 。, id: KR6k0172_X_000-bkkpn54}
+  - {type: punctuation, offset: 255, content: ，, id: KR6k0172_X_000-bkkpn55}
+  - {type: line-break, offset: 256, content: '', id: KR6k0172_X_000-0308a18, ed: X, 'n': 0308a18}
+  - {type: line-break, offset: 256, content: '', id: KR6k0172_X_000-0207a15, ed: R070, 'n': 0207a15}
+  - {type: punctuation, offset: 259, content: 。, id: KR6k0172_X_000-bkkpn56}
+  - {type: punctuation, offset: 263, content: ，, id: KR6k0172_X_000-bkkpn57}
+  - {type: punctuation, offset: 267, content: 。, id: KR6k0172_X_000-bkkpn58}
+  - {type: substitution, offset: 269, original: 翫, replacement: 玩, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0446}}
+  - {type: punctuation, offset: 271, content: ，, id: KR6k0172_X_000-bkkpn59}
+  - {type: punctuation, offset: 275, content: 。, id: KR6k0172_X_000-bkkpn60}
+  - {type: line-break, offset: 276, content: '', id: KR6k0172_X_000-0308a19, ed: X, 'n': 0308a19}
+  - {type: line-break, offset: 276, content: '', id: KR6k0172_X_000-0207a16, ed: R070, 'n': 0207a16}
+  - {type: punctuation, offset: 279, content: ，, id: KR6k0172_X_000-bkkpn61}
+  - {type: substitution, offset: 282, original: 塾, replacement: 孰, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3905}}
+  - {type: punctuation, offset: 283, content: 。, id: KR6k0172_X_000-bkkpn62}
+  - {type: variant, offset: 285, length: 1, content: 已, 卍續: 巳}
+  - {type: punctuation, offset: 287, content: ，, id: KR6k0172_X_000-bkkpn63}
+  - {type: punctuation, offset: 291, content: 。, id: KR6k0172_X_000-bkkpn64}
+  - {type: line-break, offset: 296, content: '', id: KR6k0172_X_000-0308a20, ed: X, 'n': 0308a20}
+  - {type: line-break, offset: 296, content: '', id: KR6k0172_X_000-0207a17, ed: R070, 'n': 0207a17}
+  - {type: punctuation, offset: 297, content: ，, id: KR6k0172_X_000-bkkpn65}
+  - {type: substitution, offset: 300, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
+  - {type: punctuation, offset: 301, content: 。, id: KR6k0172_X_000-bkkpn66}
+  - {type: punctuation, offset: 306, content: ，, id: KR6k0172_X_000-bkkpn67}
+  - {type: substitution, offset: 306, original: 輙, replacement: 輒, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2042}}
+  - {type: punctuation, offset: 311, content: 。, id: KR6k0172_X_000-bkkpn68}
+  - {type: punctuation, offset: 315, content: ，, id: KR6k0172_X_000-bkkpn69}
+  - {type: line-break, offset: 316, content: '', id: KR6k0172_X_000-0308a21, ed: X, 'n': 0308a21}
+  - {type: line-break, offset: 316, content: '', id: KR6k0172_X_000-0207a18, ed: R070, 'n': 0207a18}
+  - {type: substitution, offset: 316, original: 摭, replacement: 托, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4100}}
+  - {type: substitution, offset: 317, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 319, content: 。, id: KR6k0172_X_000-bkkpn70}
+  - {type: punctuation, offset: 323, content: ，, id: KR6k0172_X_000-bkkpn71}
+  - {type: punctuation, offset: 327, content: 。, id: KR6k0172_X_000-bkkpn72}
+  - {type: punctuation, offset: 331, content: 。, id: KR6k0172_X_000-bkkpn73}
+  - {type: variant, offset: 334, length: 1, content: 已, 卍續: 巳}
+  - {type: punctuation, offset: 335, content: 。, id: KR6k0172_X_000-bkkpn74}
+  - {type: line-break, offset: 336, content: '', id: KR6k0172_X_000-0308a22, ed: X, 'n': 0308a22}
+  - {type: line-break, offset: 336, content: '', id: KR6k0172_X_000-0207b01, ed: R070, 'n': 0207b01}
+  - {type: punctuation, offset: 340, content: ，, id: KR6k0172_X_000-bkkpn75}
+  - {type: punctuation, offset: 344, content: 。, id: KR6k0172_X_000-bkkpn76}
+  - {type: punctuation, offset: 348, content: ，, id: KR6k0172_X_000-bkkpn77}
+  - {type: punctuation, offset: 353, content: 。, id: KR6k0172_X_000-bkkpn78}
+  - {type: line-break, offset: 356, content: '', id: KR6k0172_X_000-0308a23, ed: X, 'n': 0308a23}
+  - {type: line-break, offset: 356, content: '', id: KR6k0172_X_000-0207b02, ed: R070, 'n': 0207b02}
+  - {type: punctuation, offset: 357, content: ，, id: KR6k0172_X_000-bkkpn79}
+  - {type: substitution, offset: 360, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 361, content: 。, id: KR6k0172_X_000-bkkpn80}
+  - {type: punctuation, offset: 365, content: ，, id: KR6k0172_X_000-bkkpn81}
+  - {type: punctuation, offset: 370, content: 。, id: KR6k0172_X_000-bkkpn82}
+  - {type: punctuation, offset: 375, content: ，, id: KR6k0172_X_000-bkkpn83}
+  - {type: line-break, offset: 376, content: '', id: KR6k0172_X_000-0308a24, ed: X, 'n': 0308a24}
+  - {type: line-break, offset: 376, content: '', id: KR6k0172_X_000-0207b03, ed: R070, 'n': 0207b03}
+  - {type: punctuation, offset: 381, content: 。, id: KR6k0172_X_000-bkkpn84}
+  - {type: punctuation, offset: 385, content: ，, id: KR6k0172_X_000-bkkpn85}
+  - {type: punctuation, offset: 391, content: 。, id: KR6k0172_X_000-bkkpn86}
+  - {type: punctuation, offset: 396, content: ，, id: KR6k0172_X_000-bkkpn87}
+  - {type: page-break, offset: 396, content: '', id: KR6k0172_X_000-0308b, 'n': 0308b, ed: X, source_xml_id: X44.0743.0308b}
+  - {type: line-break, offset: 396, content: '', id: KR6k0172_X_000-0308b01, ed: X, 'n': 0308b01}
+  - {type: line-break, offset: 396, content: '', id: KR6k0172_X_000-0207b04, ed: R070, 'n': 0207b04}
+  - {type: punctuation, offset: 400, content: 。, id: KR6k0172_X_000-bkkpn88}
+  - {type: punctuation, offset: 404, content: ，, id: KR6k0172_X_000-bkkpn89}
+  - {type: punctuation, offset: 408, content: 。, id: KR6k0172_X_000-bkkpn90}
+  - {type: substitution, offset: 408, original: 輙, replacement: 輒, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2042}}
+  - {type: punctuation, offset: 412, content: ，, id: KR6k0172_X_000-bkkpn91}
+  - {type: variant, offset: 415, length: 1, content: 己, 卍續: 巳}
+  - {type: punctuation, offset: 416, content: 。, id: KR6k0172_X_000-bkkpn92}
+  - {type: line-break, offset: 416, content: '', id: KR6k0172_X_000-0308b02, ed: X, 'n': 0308b02}
+  - {type: line-break, offset: 416, content: '', id: KR6k0172_X_000-0207b05, ed: R070, 'n': 0207b05}
+  - {type: variant, offset: 418, length: 1, content: 已, 卍續: 巳}
+  - {type: punctuation, offset: 420, content: ，, id: KR6k0172_X_000-bkkpn93}
+  - {type: variant, offset: 422, length: 1, content: 已, 卍續: 巳}
+  - {type: punctuation, offset: 424, content: 。, id: KR6k0172_X_000-bkkpn94}
+  - {type: xml-element, offset: 424, content: '', id: pX44p0308a0601_end, name: p, role: close, attrs: {'xml:id': pX44p0308a0601}}
+  - {type: line-break, offset: 424, content: '', id: KR6k0172_X_000-0308b03, ed: X, 'n': 0308b03}
+  - {type: line-break, offset: 424, content: '', id: KR6k0172_X_000-0308b04, ed: X, 'n': 0308b04}
+  - {type: line-break, offset: 424, content: '', id: KR6k0172_X_000-0308b05, ed: X, 'n': 0308b05}
+  - {type: line-break, offset: 424, content: '', id: KR6k0172_X_000-0308b06, ed: X, 'n': 0308b06}
+  - {type: line-break, offset: 424, content: '', id: KR6k0172_X_000-0308b07, ed: X, 'n': 0308b07}
+  - {type: punctuation, offset: 424, content: 'N', id: KR6k0172_X_000-bkkpn95}
+  - {type: punctuation, offset: 424, content: o, id: KR6k0172_X_000-bkkpn96}
+  - {type: punctuation, offset: 424, content: ., id: KR6k0172_X_000-bkkpn97}
+  - {type: punctuation, offset: 424, content: '7', id: KR6k0172_X_000-bkkpn98}
+  - {type: punctuation, offset: 424, content: '4', id: KR6k0172_X_000-bkkpn99}
+  - {type: punctuation, offset: 424, content: '3', id: KR6k0172_X_000-bkkpn100}
+  - {type: line-break, offset: 424, content: '', id: KR6k0172_X_000-0308b08, ed: X, 'n': 0308b08}
+  - {type: line-break, offset: 424, content: '', id: KR6k0172_X_000-0208a01, ed: R070, 'n': 0208a01}
+  - {type: variant, offset: 514, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 537, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 538, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 539, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 547, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 589, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 675, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 687, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 728, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 788, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 792, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 831, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 837, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 903, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 947, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 952, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 964, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 989, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1109, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1161, length: 1, content: 刺, 卍續: 剌}
+  - {type: variant, offset: 1177, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1186, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1205, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1212, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1214, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1263, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1271, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1407, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1417, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1442, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1512, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1542, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1595, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1677, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 1688, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 1756, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1895, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1940, length: 1, content: 椎, 卍續: 推}
+  - {type: variant, offset: 1965, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1973, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1980, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 1996, length: 1, content: 椎, 卍續: 推}
+  - {type: variant, offset: 2029, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2068, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 2094, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2100, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2141, length: 1, content: 斂, 卍續: 歛}
+  - {type: variant, offset: 2152, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 2156, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2177, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2203, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2215, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2239, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2305, length: 1, content: 數, 卍續: 教}
+  - {type: variant, offset: 2345, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2369, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2400, length: 1, content: 數, 卍續: 教}
+  - {type: variant, offset: 2416, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2445, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2476, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2482, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 2495, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 2496, length: 1, content: 己, 卍續: 已}
+  - {type: variant, offset: 2519, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 2541, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 2599, length: 1, content: 不, 卍續: ''}
+  - {type: variant, offset: 2604, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2656, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2713, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2725, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2735, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2745, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2774, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2892, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2893, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 2997, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 3040, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3078, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3119, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3180, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3183, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3190, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3193, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3214, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3215, length: 1, content: 藏, 卍續: 臧}
+  - {type: variant, offset: 3233, length: 1, content: 臧，X44n0743_p0310c07, 卍續: 藏}
+  - {type: variant, offset: 3234, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3237, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3260, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3272, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3354, length: 1, content: 使, 卍續: 便}
+  - {type: variant, offset: 3430, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3451, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3459, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3462, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3472, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3529, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3555, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 3572, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3594, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3618, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3663, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3684, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3697, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3762, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3770, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3813, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3817, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3819, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3830, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3854, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3857, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3859, length: 1, content: 瑯, 卍續: 瑘}
+  - {type: variant, offset: 3869, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3902, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 3988, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4010, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4035, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4050, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4076, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4156, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4159, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4168, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4189, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4225, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4301, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4334, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4378, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 4386, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 4387, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4394, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 4403, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4425, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 4434, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4450, length: 1, content: 即T54n2131_p1175a20X39n0709_p0335a09, 卍續: 耶}
+  - {type: variant, offset: 4455, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4485, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4512, length: 1, content: 杞, 卍續: 𣏌}
+  - {type: variant, offset: 4517, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4618, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4640, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4696, length: 1, content: 獷, 卍續: 鑛}
+  - {type: variant, offset: 4710, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 4751, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4870, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4871, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4896, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4898, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 4939, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4994, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 4997, length: 1, content: 穀T22n1425_p0358b03, 卍續: 𥼆}
+  - {type: variant, offset: 5013, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5072, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5083, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5114, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5121, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5126, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5150, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5204, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5207, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5210, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5220, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 5286, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5292, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5313, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5336, length: 1, content: 說, 卍續: 諸}
+  - {type: variant, offset: 5342, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5388, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5395, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5447, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5519, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5558, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5566, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 5572, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5577, length: 1, content: 標X40n0724_p0772a01, 卍續: 慓}
+  - {type: variant, offset: 5638, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5656, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5665, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5668, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5676, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5784, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5785, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5787, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 5791, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5828, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 5888, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5895, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5907, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5908, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5941, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5951, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5968, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5971, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5975, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 5985, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6043, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6090, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 6129, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 6134, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 6159, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 6180, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6186, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6245, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6282, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 6348, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6368, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6380, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6396, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 6411, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6472, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 6480, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6487, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6507, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6510, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6511, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6512, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 6545, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 6552, length: 1, content: 汝, 卍續: 沙}
+  - {type: variant, offset: 6560, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 6610, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6636, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6665, length: 1, content: 券, 卍續: 劵}
+  - {type: variant, offset: 6669, length: 1, content: 券, 卍續: 劵}
+  - {type: variant, offset: 6688, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6765, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6815, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6823, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6857, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6932, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6968, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6979, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 6987, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7006, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7020, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 7089, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 7300, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 7309, length: 1, content: 刺, 卍續: 剌}
+  - {type: variant, offset: 7346, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7424, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7519, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7531, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7562, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7604, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7635, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 7677, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7705, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7705, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7757, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7765, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 7815, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7818, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7822, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 7823, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7909, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7918, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7956, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7965, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 7986, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8011, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 8042, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8052, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 8061, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8073, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8098, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8099, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8125, length: 1, content: 裟, 卍續: 婆}
+  - {type: variant, offset: 8129, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8130, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8213, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8231, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8243, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8268, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8271, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8294, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 8300, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 8425, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8515, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8517, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 8558, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8564, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8565, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8583, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 8585, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 8676, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8704, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8709, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8720, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8790, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8810, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8844, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8852, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 8883, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9018, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9086, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9126, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9317, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 9337, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9383, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9395, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9450, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9471, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 9565, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9585, length: 1, content: 者, 卍續: 奢}
+  - {type: variant, offset: 9593, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9597, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9647, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9663, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9670, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9721, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9732, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9738, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9741, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9789, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9821, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9880, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 9893, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9896, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 9951, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 9982, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 10007, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10061, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10071, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10078, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10161, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10195, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 10203, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10248, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10284, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10299, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10306, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10325, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10325, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10364, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10386, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 10484, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10485, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10647, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10663, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 10673, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10676, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10705, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10716, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 10741, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10764, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10799, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10802, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10833, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 10882, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10888, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 10924, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10925, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10936, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10938, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 10992, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11087, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11121, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11146, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11153, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11196, length: 1, content: 匃, 卍續: 勾}
+  - {type: variant, offset: 11252, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11260, length: 1, content: 齊T53n2122_p0931c20, 卍續: 齋}
+  - {type: variant, offset: 11299, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11335, length: 1, content: 麈, 卍續: 塵}
+  - {type: variant, offset: 11356, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11369, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11405, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 11438, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11473, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11502, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11514, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11514, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11528, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11571, length: 1, content: 此, 卍續: 比}
+  - {type: variant, offset: 11618, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11644, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11853, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11892, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11903, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 11935, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11958, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11963, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11977, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11981, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11989, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 11989, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12003, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12018, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12085, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12097, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12114, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12137, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12169, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12183, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12195, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12212, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12222, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 12232, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12238, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12257, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12268, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12295, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12334, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12335, length: 1, content: 岸, 卍續: 到}
+  - {type: variant, offset: 12337, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12346, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12360, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12376, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12382, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12385, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12407, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12410, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12426, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12426, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12486, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12511, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 12561, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 12586, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12611, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12623, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12637, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12642, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12653, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12728, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12737, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12745, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 12745, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12750, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 12757, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12771, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 12774, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 12774, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12779, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12790, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12874, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12887, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12904, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12909, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12921, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12924, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12937, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12938, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12941, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12949, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12979, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12982, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 12991, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13002, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13007, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13013, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13051, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13076, length: 1, content: 慮, 卍續: 盧}
+  - {type: variant, offset: 13123, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13137, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13152, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13196, length: 1, content: 使, 卍續: 便}
+  - {type: variant, offset: 13217, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 13250, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13282, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13290, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13456, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13469, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13509, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13538, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13550, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13566, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 13635, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13643, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13646, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 13678, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 13732, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 13777, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13784, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13788, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 13817, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 13822, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14007, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14019, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14039, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 14104, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14125, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14207, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 14237, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14259, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 14392, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14506, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14515, length: 1, content: 刺, 卍續: 剌}
+  - {type: variant, offset: 14525, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14529, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14537, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 14588, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 14609, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14620, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14627, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14643, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14684, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14699, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14784, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 14795, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14831, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14867, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14878, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 14902, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 14907, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 14992, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 14999, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15060, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15082, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15092, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15148, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15187, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15195, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15204, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15220, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 15376, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 15416, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15449, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15489, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15529, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15568, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15597, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15628, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 15739, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15795, length: 1, content: 白, 卍續: 自}
+  - {type: variant, offset: 15880, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15937, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 15979, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16043, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16046, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16054, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16066, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 16067, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16073, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16082, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 16083, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 16098, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16140, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16161, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16213, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 16232, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16280, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16290, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16347, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16363, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16377, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 16393, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16411, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16415, length: 1, content: 此, 卍續: 比}
+  - {type: variant, offset: 16419, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16427, length: 1, content: 汁T40n1804_p0150c27T53n2122_p0699a26, 卍續: 汗}
+  - {type: variant, offset: 16445, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16461, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16463, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 16466, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16469, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16488, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16503, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16505, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16554, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16561, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16589, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 16592, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16620, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16629, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16705, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 16711, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 16718, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16726, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16790, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 16797, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16800, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16821, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16837, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16870, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16871, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16877, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16903, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 16916, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16930, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16931, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16932, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 16980, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17023, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17024, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17079, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 17084, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 17102, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17133, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17150, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17158, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17161, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17179, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17185, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 17185, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17202, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17204, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17237, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17250, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17254, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17265, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17270, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17275, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17285, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17288, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 17304, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17306, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 17317, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17335, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 17356, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17406, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 17450, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17462, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 17510, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17549, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 17618, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17645, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17680, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17747, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17758, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17866, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17902, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 17989, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18097, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 18189, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18256, length: 1, content: 慄, 卍續: 慓}
+  - {type: variant, offset: 18315, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18419, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18450, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 18456, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18470, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 18494, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18513, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18516, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18519, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18577, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18626, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18655, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18686, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18718, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18763, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18811, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18811, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18817, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 18851, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18879, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18892, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18899, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 18910, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 18928, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18945, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 18959, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 18981, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19017, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19022, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19101, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19120, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19153, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19160, length: 1, content: 懷, 卍續: 壞}
+  - {type: variant, offset: 19160, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19230, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19237, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19261, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19265, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 19354, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19364, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19390, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 19466, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19563, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 19580, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 19585, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19662, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19686, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19714, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 19754, length: 1, content: 樂, 卍續: 藥}
+  - {type: variant, offset: 19757, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19789, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19862, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19896, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 19904, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 20037, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 20191, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 20194, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 20216, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 20218, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 20244, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 20257, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 20281, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 20316, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 20329, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 20407, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 20416, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 20485, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 21038, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 21077, length: 1, content: 法, 卍續: 況}
+  - {type: variant, offset: 21100, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 21113, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21123, length: 1, content: 但, 卍續: 伹}
+  - {type: variant, offset: 21130, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21213, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21241, length: 1, content: 浴, 卍續: 俗}
+  - {type: variant, offset: 21368, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21398, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21415, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21467, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21472, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21629, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21672, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21897, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 21990, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22016, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 22132, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22140, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22182, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22216, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22347, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22367, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22407, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22525, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22586, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22631, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22737, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22764, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22806, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22852, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22865, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22868, length: 1, content: 十, 卍續: ''}
+  - {type: variant, offset: 22870, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22888, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22973, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22978, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 22988, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23028, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23109, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23148, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23191, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23385, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23431, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23439, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23449, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23479, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23528, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23691, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23715, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23739, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 23759, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23786, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23807, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23970, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 23989, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 24005, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 24036, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 24087, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 24156, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 24165, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 24179, length: 0, content: '', 卍續: 念}
+  - {type: variant, offset: 24185, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 24188, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 24249, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 24266, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 24311, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 25132, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 25366, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 25644, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 25901, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 25965, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 25991, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 26055, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 26135, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 26307, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 27823, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 27932, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 28016, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 28119, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 28143, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 28304, length: 1, content: 請, 卍續: 情}
+  - {type: variant, offset: 28336, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 28377, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 28393, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 28439, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 29112, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 29406, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 29908, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 30026, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 30071, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 30425, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 30458, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 30585, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 30740, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 30819, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 30980, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 30989, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 31022, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 31065, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 31197, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 31743, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 31799, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 31931, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 31953, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 31958, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 31961, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 32387, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 32466, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 32550, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 32619, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 32737, length: 1, content: 己, 卍續: 巳}
+  - {type: variant, offset: 32835, length: 1, content: 已, 卍續: 巳}
+  - {type: variant, offset: 33067, length: 1, content: 已, 卍續: 巳}
+  body: []
+  back: []
+hash: sha256:f2a32414e512dcfc626998720bf66914666dc8d768b2b26cd569f3d06eabab72

@@ -1,0 +1,513 @@
+canonical_identifier: bkk:krp/KR6k0172/v1
+canonical_location: https://kanripo.org/bkk/KR6k0172/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 毗尼討要
+  identifiers:
+    alt_id:
+    - X44n0743
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X44/X44n0743.xml
+    old_id: X44n0743
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0172_000.yaml, hash: 'sha256:ee91e01a3d733cd8f44b37b6d0fe3d261b4862f80e862fc4d598d0b3006d9313'}
+  - {seq: 2, filename: KR6k0172_002.yaml, hash: 'sha256:2d755b271184e7e5f43960e6e43780a5a66bfc1964af470e25d367cf75b9b7ca'}
+  - {seq: 3, filename: KR6k0172_003.yaml, hash: 'sha256:900721af01889e78d70a2f62e326456f6a086bf7f94a26efbfacc415e2135ff8'}
+  - {seq: 4, filename: KR6k0172_004.yaml, hash: 'sha256:57aa345695f243eb0e6b6a5a0d62815d5f6ab5da27938b893b670123cf4c5213'}
+  - {seq: 5, filename: KR6k0172_005.yaml, hash: 'sha256:508dab8d0ef8828e93ae6ceef6f04a18aaef96240738d61476cf0f7587c8f2d9'}
+  - {seq: 6, filename: KR6k0172_006.yaml, hash: 'sha256:cd74d7b32477283cefddfb8a7463b5dab8834a2645d656514e700270b5342d27'}
+  - {seq: 7, filename: KR6k0172_007.yaml, hash: 'sha256:0ce4fa8ffbf73f2784548688e3632db770074169d55389d20137aebc7e7ca5d2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0172_000.markers.yaml, hash: 'sha256:f2a32414e512dcfc626998720bf66914666dc8d768b2b26cd569f3d06eabab72'}
+  - {seq: 2, role: markers, filename: assets/KR6k0172_002.markers.yaml, hash: 'sha256:b21a270581aa8393a2709f4955394ebfcae817cca574325099059c4558dfdf59'}
+  - {seq: 3, role: markers, filename: assets/KR6k0172_003.markers.yaml, hash: 'sha256:1bc7919b7626f4333a5fa44b53bb1652d1d8d7dbf042e0148526b48df93d7a5c'}
+  - {seq: 4, role: markers, filename: assets/KR6k0172_004.markers.yaml, hash: 'sha256:f59695df9e3dbb4725ab5246c55e57f3553ae745197300c02e16a3f58f9bcc68'}
+  - {seq: 5, role: markers, filename: assets/KR6k0172_005.markers.yaml, hash: 'sha256:fb70498aa1e5f71575ce673c240f8e924c6e4d5a48e0754fdd24e8aac80bf432'}
+  - {seq: 6, role: markers, filename: assets/KR6k0172_006.markers.yaml, hash: 'sha256:0069f55fbf9b92fd291dce728d5cc9afb6e23104143f1f30f80244809a83c000'}
+  - {seq: 7, role: markers, filename: assets/KR6k0172_007.markers.yaml, hash: 'sha256:1d40b10c51c0d3f35581a8fe231708399aab6aae1ead4aa554c08ddbb6e36a9d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0172_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 743-A 毗尼討要序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0172_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 17403
+  label: 毗尼討要卷上正釋四分傍通諸部
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0172_X_1a-mulu-1
+    span:
+    - body
+    - 116
+    - 116
+  label: 標宗勸學章第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0172_X_1a-mulu-2
+    span:
+    - body
+    - 2603
+    - 2603
+  label: 教興由致章第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0172_X_1a-mulu-3
+    span:
+    - body
+    - 4023
+    - 4023
+  label: 篇聚釋名章第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0172_X_1a-mulu-4
+    span:
+    - body
+    - 5768
+    - 5768
+  label: 羯磨釋要章第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0172_X_1a-mulu-5
+    span:
+    - body
+    - 8616
+    - 8616
+  label: 結界興廢章第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0172_X_1a-mulu-6
+    span:
+    - body
+    - 12784
+    - 12784
+  label: 鳴槌集眾章第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0172_X_1a-mulu-7
+    span:
+    - body
+    - 14563
+    - 14563
+  label: 足數興廢章第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0172_X_1a-mulu-8
+    span:
+    - body
+    - 15780
+    - 15780
+  label: 受欲成壞章第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0172_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 24314
+  label: 毗尼討要上末
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0172_X_1b-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 受具戒章第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0172_X_1b-mulu-2
+    span:
+    - body
+    - 7080
+    - 7080
+  label: 說六念章第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0172_X_1b-mulu-3
+    span:
+    - body
+    - 7714
+    - 7714
+  label: 受捨護衣章第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0172_X_1b-mulu-4
+    span:
+    - body
+    - 11665
+    - 11665
+  label: 受捨護鉢章第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0172_X_1b-mulu-5
+    span:
+    - body
+    - 12847
+    - 12847
+  label: 資緣淨施章第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0172_X_1b-mulu-6
+    span:
+    - body
+    - 14367
+    - 14367
+  label: 四藥受淨章第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0172_X_1b-mulu-7
+    span:
+    - body
+    - 16951
+    - 16951
+  label: 師徒相攝章第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0172_X_1b-mulu-8
+    span:
+    - body
+    - 20359
+    - 20359
+  label: 說戒儀式章第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0172_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 33173
+  label: 毗尼討要卷中正釋四分傍通諸部
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0172_X_2a-mulu-1
+    span:
+    - body
+    - 79
+    - 79
+  label: 安居受夏章第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0172_X_2a-mulu-2
+    span:
+    - body
+    - 2308
+    - 2308
+  label: 受日是非章第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0172_X_2a-mulu-3
+    span:
+    - body
+    - 4292
+    - 4292
+  label: 自恣舉懺章第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0172_X_2a-mulu-4
+    span:
+    - body
+    - 6628
+    - 6628
+  label: 隨戒釋要章第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0172_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 19722
+  label: 毗尼討要卷中末
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0172_X_2b-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 綱維匡眾章第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0172_X_2b-mulu-2
+    span:
+    - body
+    - 2835
+    - 2835
+  label: 翻淨資粮章第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0172_X_2b-mulu-3
+    span:
+    - body
+    - 8444
+    - 8444
+  label: 篇聚懺悔章第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0172_X_2b-mulu-4
+    span:
+    - body
+    - 15746
+    - 15746
+  label: 捨墮還淨章第二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0172_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 20959
+  label: 毗尼討要卷下本正釋四分傍通諸部
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0172_X_3a-mulu-1
+    span:
+    - body
+    - 154
+    - 154
+  label: 受請訃會章第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0172_X_3a-mulu-2
+    span:
+    - body
+    - 3302
+    - 3302
+  label: 道俗屆寺章第二十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0172_X_3a-mulu-3
+    span:
+    - body
+    - 5039
+    - 5039
+  label: 致敬尊儀章第二十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0172_X_3a-mulu-4
+    span:
+    - body
+    - 7190
+    - 7190
+  label: 受翻邪三歸章第二十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0172_X_3a-mulu-5
+    span:
+    - body
+    - 9386
+    - 9386
+  label: 受五戒章第二十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0172_X_3a-mulu-6
+    span:
+    - body
+    - 11165
+    - 11165
+  label: 受八戒章第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0172_X_3a-mulu-7
+    span:
+    - body
+    - 13348
+    - 13348
+  label: 受十戒章第三十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0172_X_3a-mulu-8
+    span:
+    - body
+    - 17634
+    - 17634
+  label: 受菩薩戒章第三十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0172_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 20671
+  label: 毗尼討要卷下末
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0172_X_3b-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 瞻病送終章第三十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0172_X_3b-mulu-2
+    span:
+    - body
+    - 2461
+    - 2461
+  label: 亡衣受法章第三十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0172_X_3b-mulu-3
+    span:
+    - body
+    - 10198
+    - 10198
+  label: 難行訓誡章第三十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0172_X_3b-mulu-4
+    span:
+    - body
+    - 13960
+    - 13960
+  label: 尼授學戒章第三十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0172_X_3b-mulu-5
+    span:
+    - body
+    - 15411
+    - 15411
+  label: 尼乞畜眾章第三十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0172_X_3b-mulu-6
+    span:
+    - body
+    - 15763
+    - 15763
+  label: 尼懺罪說戒章第三十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0172_X_3b-mulu-7
+    span:
+    - body
+    - 16757
+    - 16757
+  label: 尼安居自恣章第三十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0172_X_3b-mulu-8
+    span:
+    - body
+    - 18418
+    - 18418
+  label: 尼隨戒釋要章第四十
+  type: mulu
+  level: 1
+hash: sha256:84d87891729ca7166309884083d7260800f0e92848fc26f04b80d95c54ec78c7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
