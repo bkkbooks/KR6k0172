@@ -8,10 +8,10 @@ body:
   hash: sha256:299cf9f8afe4baaef8baddf86d798308aa14efde521dcb1f15cd757525033af1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 毗尼討要卷中末, id: KR6k0172_X_2b-juan-start, juan_n: 2b, jhead: 毗尼討要卷中末}
-  - {type: 其他, offset: 0, content: 綱維匡眾章第二十一, id: KR6k0172_X_2b-mulu-1, level: '1'}
-  - {type: 其他, offset: 2835, content: 翻淨資粮章第二十二, id: KR6k0172_X_2b-mulu-2, level: '1'}
-  - {type: 其他, offset: 8444, content: 篇聚懺悔章第二十三, id: KR6k0172_X_2b-mulu-3, level: '1'}
-  - {type: 其他, offset: 15746, content: 捨墮還淨章第二十四, id: KR6k0172_X_2b-mulu-4, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 綱維匡眾章第二十一, id: KR6k0172_X_2b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2835, content: 翻淨資粮章第二十二, id: KR6k0172_X_2b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8444, content: 篇聚懺悔章第二十三, id: KR6k0172_X_2b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15746, content: 捨墮還淨章第二十四, id: KR6k0172_X_2b-mulu-4, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 19722, content: 毗尼討要卷中末, id: KR6k0172_X_2b-juan-end, juan_n: 2b, jhead: 毗尼討要卷中末}
 metadata:
   title: 毗尼討要
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X44/X44n0743.xml
     old_id: X44n0743
-hash: sha256:55d27883d3e11d7aa82e987eaa6b62bc757321dc7296b5fba64790a1bd65df42
+hash: sha256:5447676fbddc3b500197c4be8cafbcd7604051e832d034fd78ba737585f62dcf

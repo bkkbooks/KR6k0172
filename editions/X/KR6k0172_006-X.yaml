@@ -8,14 +8,14 @@ body:
   hash: sha256:5cd6d1cc0f77c3e35233067a98d9d12bfb65f7525d4b6bc4cbd3233c433ac318
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 毗尼討要卷下本正釋四分傍通諸部, id: KR6k0172_X_3a-juan-start, juan_n: 3a, jhead: 毗尼討要卷下本正釋四分傍通諸部}
-  - {type: 其他, offset: 154, content: 受請訃會章第二十五, id: KR6k0172_X_3a-mulu-1, level: '1'}
-  - {type: 其他, offset: 3302, content: 道俗屆寺章第二十六, id: KR6k0172_X_3a-mulu-2, level: '1'}
-  - {type: 其他, offset: 5039, content: 致敬尊儀章第二十七, id: KR6k0172_X_3a-mulu-3, level: '1'}
-  - {type: 其他, offset: 7190, content: 受翻邪三歸章第二十八, id: KR6k0172_X_3a-mulu-4, level: '1'}
-  - {type: 其他, offset: 9386, content: 受五戒章第二十九, id: KR6k0172_X_3a-mulu-5, level: '1'}
-  - {type: 其他, offset: 11165, content: 受八戒章第三十, id: KR6k0172_X_3a-mulu-6, level: '1'}
-  - {type: 其他, offset: 13348, content: 受十戒章第三十一, id: KR6k0172_X_3a-mulu-7, level: '1'}
-  - {type: 其他, offset: 17634, content: 受菩薩戒章第三十二, id: KR6k0172_X_3a-mulu-8, level: '1'}
+  - {type: 'cbeta:mulu', offset: 154, content: 受請訃會章第二十五, id: KR6k0172_X_3a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3302, content: 道俗屆寺章第二十六, id: KR6k0172_X_3a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5039, content: 致敬尊儀章第二十七, id: KR6k0172_X_3a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7190, content: 受翻邪三歸章第二十八, id: KR6k0172_X_3a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9386, content: 受五戒章第二十九, id: KR6k0172_X_3a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11165, content: 受八戒章第三十, id: KR6k0172_X_3a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13348, content: 受十戒章第三十一, id: KR6k0172_X_3a-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 17634, content: 受菩薩戒章第三十二, id: KR6k0172_X_3a-mulu-8, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 20959, content: 毗尼討要卷下本, id: KR6k0172_X_3a-juan-end, juan_n: 3a, jhead: 毗尼討要卷下本}
 metadata:
   title: 毗尼討要
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X44/X44n0743.xml
     old_id: X44n0743
-hash: sha256:9790e6994edab4e96343db531674ffec1406eb3e052d3a7825e6a10d0a8ca618
+hash: sha256:c9ae1375f34eda8aaa35b8bf265031a62fa3f1df4cca7894ad3fadc823024ea2

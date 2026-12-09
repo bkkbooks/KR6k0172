@@ -8,10 +8,10 @@ body:
   hash: sha256:16e6765e0c79e1737593baa0f539e44789fd6e518bad33fc57854d504d936f61
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 毗尼討要卷中正釋四分傍通諸部, id: KR6k0172_X_2a-juan-start, juan_n: 2a, jhead: 毗尼討要卷中正釋四分傍通諸部}
-  - {type: 其他, offset: 79, content: 安居受夏章第十七, id: KR6k0172_X_2a-mulu-1, level: '1'}
-  - {type: 其他, offset: 2308, content: 受日是非章第十八, id: KR6k0172_X_2a-mulu-2, level: '1'}
-  - {type: 其他, offset: 4292, content: 自恣舉懺章第十九, id: KR6k0172_X_2a-mulu-3, level: '1'}
-  - {type: 其他, offset: 6628, content: 隨戒釋要章第二十, id: KR6k0172_X_2a-mulu-4, level: '1'}
+  - {type: 'cbeta:mulu', offset: 79, content: 安居受夏章第十七, id: KR6k0172_X_2a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2308, content: 受日是非章第十八, id: KR6k0172_X_2a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4292, content: 自恣舉懺章第十九, id: KR6k0172_X_2a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6628, content: 隨戒釋要章第二十, id: KR6k0172_X_2a-mulu-4, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 33173, content: 毗尼討要卷中本, id: KR6k0172_X_2a-juan-end, juan_n: 2a, jhead: 毗尼討要卷中本}
 metadata:
   title: 毗尼討要
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X44/X44n0743.xml
     old_id: X44n0743
-hash: sha256:27087232c2722daec9cea0d47d1179f538a58d16c5cd4fcc8ff18d69ca1ea922
+hash: sha256:6cc7854c2d27a7188e590c7a87ea8832855d79968ef3a8885542597a61c2979b

@@ -8,14 +8,14 @@ body:
   hash: sha256:486a4b7b25e04efda0cb2cba301836b76865e5a97077826f62df1e23ab578cba
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 毗尼討要卷下末, id: KR6k0172_X_3b-juan-start, juan_n: 3b, jhead: 毗尼討要卷下末}
-  - {type: 其他, offset: 0, content: 瞻病送終章第三十三, id: KR6k0172_X_3b-mulu-1, level: '1'}
-  - {type: 其他, offset: 2461, content: 亡衣受法章第三十四, id: KR6k0172_X_3b-mulu-2, level: '1'}
-  - {type: 其他, offset: 10198, content: 難行訓誡章第三十五, id: KR6k0172_X_3b-mulu-3, level: '1'}
-  - {type: 其他, offset: 13960, content: 尼授學戒章第三十六, id: KR6k0172_X_3b-mulu-4, level: '1'}
-  - {type: 其他, offset: 15411, content: 尼乞畜眾章第三十七, id: KR6k0172_X_3b-mulu-5, level: '1'}
-  - {type: 其他, offset: 15763, content: 尼懺罪說戒章第三十八, id: KR6k0172_X_3b-mulu-6, level: '1'}
-  - {type: 其他, offset: 16757, content: 尼安居自恣章第三十九, id: KR6k0172_X_3b-mulu-7, level: '1'}
-  - {type: 其他, offset: 18418, content: 尼隨戒釋要章第四十, id: KR6k0172_X_3b-mulu-8, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 瞻病送終章第三十三, id: KR6k0172_X_3b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2461, content: 亡衣受法章第三十四, id: KR6k0172_X_3b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10198, content: 難行訓誡章第三十五, id: KR6k0172_X_3b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13960, content: 尼授學戒章第三十六, id: KR6k0172_X_3b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15411, content: 尼乞畜眾章第三十七, id: KR6k0172_X_3b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15763, content: 尼懺罪說戒章第三十八, id: KR6k0172_X_3b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16757, content: 尼安居自恣章第三十九, id: KR6k0172_X_3b-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18418, content: 尼隨戒釋要章第四十, id: KR6k0172_X_3b-mulu-8, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 20649, content: 毗尼討要卷下末終, id: KR6k0172_X_3b-juan-end, juan_n: 3b, jhead: 毗尼討要卷下末終}
 metadata:
   title: 毗尼討要
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X44/X44n0743.xml
     old_id: X44n0743
-hash: sha256:dfae5a117e35f4c5f180e239367239367555c435ff6d2d8c52600bc22b49454b
+hash: sha256:496850ebf7afdf46686f345f05e947c9931c32854e794a1d042941d0598b8c8e

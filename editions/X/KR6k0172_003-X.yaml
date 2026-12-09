@@ -8,14 +8,14 @@ body:
   hash: sha256:5d82c05b3e4616eab8747fb2201f3bdaaa29c253d30511387f2eab5de46e5c77
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 毗尼討要上末, id: KR6k0172_X_1b-juan-start, juan_n: 1b, jhead: 毗尼討要上末}
-  - {type: 其他, offset: 0, content: 受具戒章第九, id: KR6k0172_X_1b-mulu-1, level: '1'}
-  - {type: 其他, offset: 7080, content: 說六念章第十, id: KR6k0172_X_1b-mulu-2, level: '1'}
-  - {type: 其他, offset: 7714, content: 受捨護衣章第十一, id: KR6k0172_X_1b-mulu-3, level: '1'}
-  - {type: 其他, offset: 11665, content: 受捨護鉢章第十二, id: KR6k0172_X_1b-mulu-4, level: '1'}
-  - {type: 其他, offset: 12847, content: 資緣淨施章第十三, id: KR6k0172_X_1b-mulu-5, level: '1'}
-  - {type: 其他, offset: 14367, content: 四藥受淨章第十四, id: KR6k0172_X_1b-mulu-6, level: '1'}
-  - {type: 其他, offset: 16951, content: 師徒相攝章第十五, id: KR6k0172_X_1b-mulu-7, level: '1'}
-  - {type: 其他, offset: 20359, content: 說戒儀式章第十六, id: KR6k0172_X_1b-mulu-8, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 受具戒章第九, id: KR6k0172_X_1b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7080, content: 說六念章第十, id: KR6k0172_X_1b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7714, content: 受捨護衣章第十一, id: KR6k0172_X_1b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11665, content: 受捨護鉢章第十二, id: KR6k0172_X_1b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12847, content: 資緣淨施章第十三, id: KR6k0172_X_1b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14367, content: 四藥受淨章第十四, id: KR6k0172_X_1b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16951, content: 師徒相攝章第十五, id: KR6k0172_X_1b-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 20359, content: 說戒儀式章第十六, id: KR6k0172_X_1b-mulu-8, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 24314, content: 毗尼討要卷上末, id: KR6k0172_X_1b-juan-end, juan_n: 1b, jhead: 毗尼討要卷上末}
 metadata:
   title: 毗尼討要
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X44/X44n0743.xml
     old_id: X44n0743
-hash: sha256:595fabb2de1717d9c97fe8e1c290237b04f18b81d400e53ec0a2ef5d297a096c
+hash: sha256:ebbb495c94f27075c48c3a772ac8138bf218727312b02717c3677ed28d2ecbb0

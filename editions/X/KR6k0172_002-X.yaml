@@ -8,14 +8,14 @@ body:
   hash: sha256:12e64ed27409997b4533a8871447d57df09736f57a1cdb1f9d6738a5df8adfaa
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 毗尼討要卷上正釋四分傍通諸部, id: KR6k0172_X_1a-juan-start, juan_n: 1a, jhead: 毗尼討要卷上正釋四分傍通諸部}
-  - {type: 其他, offset: 116, content: 標宗勸學章第一, id: KR6k0172_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 2603, content: 教興由致章第二, id: KR6k0172_X_1a-mulu-2, level: '1'}
-  - {type: 其他, offset: 4023, content: 篇聚釋名章第三, id: KR6k0172_X_1a-mulu-3, level: '1'}
-  - {type: 其他, offset: 5768, content: 羯磨釋要章第四, id: KR6k0172_X_1a-mulu-4, level: '1'}
-  - {type: 其他, offset: 8616, content: 結界興廢章第五, id: KR6k0172_X_1a-mulu-5, level: '1'}
-  - {type: 其他, offset: 12784, content: 鳴槌集眾章第六, id: KR6k0172_X_1a-mulu-6, level: '1'}
-  - {type: 其他, offset: 14563, content: 足數興廢章第七, id: KR6k0172_X_1a-mulu-7, level: '1'}
-  - {type: 其他, offset: 15780, content: 受欲成壞章第八, id: KR6k0172_X_1a-mulu-8, level: '1'}
+  - {type: 'cbeta:mulu', offset: 116, content: 標宗勸學章第一, id: KR6k0172_X_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2603, content: 教興由致章第二, id: KR6k0172_X_1a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4023, content: 篇聚釋名章第三, id: KR6k0172_X_1a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5768, content: 羯磨釋要章第四, id: KR6k0172_X_1a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8616, content: 結界興廢章第五, id: KR6k0172_X_1a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12784, content: 鳴槌集眾章第六, id: KR6k0172_X_1a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14563, content: 足數興廢章第七, id: KR6k0172_X_1a-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15780, content: 受欲成壞章第八, id: KR6k0172_X_1a-mulu-8, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 17403, content: 毗尼討要上本, id: KR6k0172_X_1a-juan-end, juan_n: 1a, jhead: 毗尼討要上本}
 metadata:
   title: 毗尼討要
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X44/X44n0743.xml
     old_id: X44n0743
-hash: sha256:340b6d9811afca56504d4c066a7fa1fbbf53cc9cf7b15a66cba12ed89d33d7be
+hash: sha256:6d7fdcc42fd0453f278ce841f85289ecc52d262a8e74d68c3c4309a359842511
